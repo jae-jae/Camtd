@@ -6,9 +6,9 @@
 Chrome multi-threaded download manager extension,based on Aria2 and AriaNg.
 
 > [!TIP]
-> **推荐新一代全平台下载器：[TakoDown 小章鱼下载](https://takodown.com/zh)**
+> **Looking for a modern, ready-to-use downloader? Try [TakoDown](https://takodown.com)**
 >
-> 想要更现代、开箱即用的多线程下载体验？推荐试试 [**TakoDown（小章鱼下载）**](https://takodown.com/zh) —— 跨平台桌面下载器（macOS / Windows / Linux）并配套浏览器扩展，支持多线程加速、BT 与磁力链接、YouTube / B 站等视频网站、HLS / DASH 流媒体及 FTP / SFTP 下载，无需手动部署和配置 Aria2。
+> [**TakoDown**](https://takodown.com) is a cross-platform desktop downloader for macOS, Windows, and Linux with a companion browser extension. It supports multi-threaded acceleration, BitTorrent & magnet links, YouTube and other video sites, HLS / DASH streams, and FTP / SFTP — with no manual Aria2 setup required.
 
 > Aria2: [https://aria2.github.io](https://aria2.github.io/)
 
